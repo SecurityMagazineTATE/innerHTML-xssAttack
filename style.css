@@ -1,0 +1,33 @@
+body {
+    font-family: sans-serif;
+    background: #f5f7fa;
+}
+
+.container {
+    width: 500px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.title{
+    text-align: center;
+}
+
+.label{
+    font-size: 20px;
+    margin-top: 24px;
+    display: block;
+}
+
+.result {
+    width: 500px;
+    background: #fff;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.forms {
+    padding-left: 100px;
+}

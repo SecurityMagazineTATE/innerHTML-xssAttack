@@ -1,0 +1,32 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>XSS Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">XSS攻撃テスト</h1>
+
+    <div class="forms">
+      <!-- ラベル -->
+      <label class="label">入力フォーム</label>
+      <div>
+        <!-- コメント入力フォーム -->
+        <input id="input" type="text"/>
+        <!-- 投稿ボタン -->
+        <button id="btn">投稿</button>
+      </div>
+
+      <!-- コメント表示 -->
+      <label class="label">投稿結果表示</label>
+      <div class="result" id="output"></div>
+    </div>
+  </div>
+
+  <!-- ボタン実行スクリプト -->
+  <script src="script.js"></script>
+</body>
+</html>
